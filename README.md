@@ -4,6 +4,20 @@ Performance marketer turned developer, based in Italy. I build products that hel
 
 ## 🚀 Latest project
 
+### [Rata Vera](https://github.com/Hiberius/calcolo-rata-auto) — the real cost of a car bought in instalments
+
+"€99 a month" is the smallest number on an Italian car-finance quote. Rata Vera photographs the dealer's quote and shows the biggest one: the total you actually pay, the cost of credit, the recomputed APR and what the balloon payment (*maxi rata*) does at the end of the contract, in a three-act scene you can hold up to the salesperson. Official promotions are decoded with the same formula into a monthly index. Free, no sign-up, the photo is never stored.
+
+- **Stack**: Astro 5 · Preact islands · Cloudflare Workers · D1 · KV · Workers AI (Llama 4 Scout) · TypeScript strictest · 2D canvas scene with no animation library
+- **Guarantees**: photos processed in memory and never stored, personal data refused at extraction, no lender names next to results, no advice; every formula in pure, tested functions and on a public methodology page
+- **Status**: 217 unit + 40 end-to-end tests, CI and CodeQL green, MIT, live at [ratavera.hiberius.workers.dev](https://ratavera.hiberius.workers.dev), open to acquisition, licensing or a pilot
+
+[![Stars](https://img.shields.io/github/stars/Hiberius/calcolo-rata-auto?style=social&label=Star)](https://github.com/Hiberius/calcolo-rata-auto)
+
+---
+
+## 🧰 Also open source
+
 ### [CommentHide](https://github.com/Hiberius/commenthide-facebook-comment-moderation) — self-hosted Facebook comment moderation
 
 Facebook Ads fill up with crypto bait, follower farms and WhatsApp numbers within an hour of a post performing. The tools that fix that are €30–200/month subscriptions that keep your Page token on someone else's server. CommentHide does the same job as a single Cloudflare Worker in your own account, usually for free.
@@ -16,10 +30,6 @@ It is a rule engine, not a blunt switch: seven rule kinds, a dry-run mode that r
 
 [![Stars](https://img.shields.io/github/stars/Hiberius/commenthide-facebook-comment-moderation?style=social&label=Star)](https://github.com/Hiberius/commenthide-facebook-comment-moderation)
 
----
-
-## 🧰 Also open source
-
 ### [WhatsApp Receptionist](https://github.com/Hiberius/whatsapp-receptionist) — open-source AI receptionist
 
 The AI receptionist that books real appointments on WhatsApp. Crafted in Italy 🇮🇹 with GDPR built-in. Multi-tenant SaaS starter kit, MIT licensed, self-hostable in 30 minutes.
@@ -30,7 +40,7 @@ The AI receptionist that books real appointments on WhatsApp. Crafted in Italy �
 
 [![GitHub](https://img.shields.io/github/stars/Hiberius/whatsapp-receptionist?style=social&label=Star)](https://github.com/Hiberius/whatsapp-receptionist)
 
-> ⭐ Star either repo if it's useful — I'm a one-person team and stars are how I know what to keep building.
+> ⭐ Star any of these repos if it's useful — I'm a one-person team and stars are how I know what to keep building.
 
 ---
 
