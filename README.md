@@ -10,7 +10,7 @@ I run [Generation L](https://generationl.agency?utm_source=github), a lead gener
 
 | Project | What it does | Tests |
 | --- | --- | --- |
-| [**WhatsApp Receptionist**](https://github.com/Hiberius/whatsapp-receptionist) | Books appointments on WhatsApp for clinics and studios. Self-hosted, GDPR, Italian invoicing | 600 |
+| [**WhatsApp Receptionist**](https://github.com/Hiberius/whatsapp-receptionist) | AI receptionist for clinics, salons and studios. Books, moves and cancels appointments on WhatsApp, in English and Italian | 1,057 |
 | [**CommentHide**](https://github.com/Hiberius/commenthide-facebook-comment-moderation) | Hides spam under your Facebook ads and tells you why, from a Worker in your own account | 313 |
 | [**Rata Vera**](https://github.com/Hiberius/calcolo-rata-auto) | Photograph a car finance quote, read what the car really costs. In Italian | 257 |
 
